@@ -1,0 +1,13 @@
+{
+    "NECROBINDERCARDPACK-HAND_THAT_FEEDS_POWER.title": "Hand That Feeds",
+    "NECROBINDERCARDPACK-HAND_THAT_FEEDS_POWER.smartDescription": "Whenever a card is [gold]Exhausted[/gold] this turn, [gold]Summon[/gold] {Amount}",
+    "NECROBINDERCARDPACK-HAND_THAT_FEEDS_POWER.description": "Whenever a card is [gold]Exhausted[/gold] this turn, [gold]Summon[/gold].",
+
+    "NECROBINDERCARDPACK-RESOLVE_POWER.title": "Resolve",
+    "NECROBINDERCARDPACK-RESOLVE_POWER.description": "All [gold]Status[/gold] and [gold]Curse[/gold] cards gain [gold]Ethereal[/gold].",
+    "NECROBINDERCARDPACK-RESOLVE_POWER.smartDescription": "All [gold]Status[/gold] and [gold]Curse[/gold] cards gain [gold]Ethereal[/gold].",
+
+    "NECROBINDERCARDPACK-EPHEMERAL_CHAINS_POWER.title": "Ephemeral Chains",
+    "NECROBINDERCARDPACK-EPHEMERAL_CHAINS_POWER.smartDescription": "[gold]Strength[/gold] is reduced by {Amount} this turn.",
+    "NECROBINDERCARDPACK-EPHEMERAL_CHAINS_POWER.description": "[gold]Strength[/gold] is reduced this turn."
+}

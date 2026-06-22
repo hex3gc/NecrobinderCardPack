@@ -1,0 +1,10 @@
+{
+    "NECROBINDERCARDPACK-EPHEMERAL_CHAINS.title": "Ephemeral Chains",
+    "NECROBINDERCARDPACK-EPHEMERAL_CHAINS.description": "Deal {Damage:diff()} damage X times.\nEnemy loses {StrengthLoss:diff()} [gold]Strength[/gold] this turn on hit.",
+    
+    "NECROBINDERCARDPACK-HAND_THAT_FEEDS.title": "Hand That Feeds",
+    "NECROBINDERCARDPACK-HAND_THAT_FEEDS.description": "Whenever a card is [gold]Exhausted[/gold] this turn, [gold]Summon[/gold] {Summon:diff()}.\n[gold]Exhaust[/gold] {Cards:diff()} {Cards:plural:card|cards}.",
+
+    "NECROBINDERCARDPACK-RESOLVE.title": "Resolve",
+    "NECROBINDERCARDPACK-RESOLVE.description": "All [gold]Status[/gold] and [gold]Curse[/gold] cards gain [gold]Ethereal[/gold]."
+}
